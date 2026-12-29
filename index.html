@@ -255,14 +255,35 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
  const pullAndMerge=async()=>{
    const {data,error}=await client.from('life_os_data')
      .select('data,updated_at').eq('user_id',user.id).maybeSingle();
+
    if(error)throw error;
 
    const local=snapshot();
+
    if(!data){
      await writeCloud(local);
      setStatus('Synced ✓');
      return;
    }
+
+   const cloud=data.data||{};
+   const merged=mergeCloudFirst(cloud,local);
+
+   const changed=JSON.stringify(local)!==JSON.stringify(merged);
+
+   applySnapshot(merged);
+   lastUpdated=data.updated_at;
+
+   if(Object.keys(merged).some(k=>!(k in cloud))){
+     await writeCloud(merged);
+   }
+
+   setStatus('Synced ✓');
+
+   if(changed){
+     location.reload();
+   }
+ };
 
    const cloud=data.data||{};
    const merged=mergeCloudFirst(cloud,local);
