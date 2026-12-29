@@ -33,103 +33,135 @@ button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}.shell{ma
         <h1>MAKE IT<br><span>HAPPEN.</span></h1>
         <p class="hero-sub">Build the freedom. Build the business. Build yourself. And don't forget to live while doing it.</p>
       </div>
-      <div class="hero-foot"><div class="date-large" id="fullDate">2027</div><div class="quote">CONSISTENCY OVER INTENSITY</div></div>
+      <div class="hero-foot"><div class="date-large" id="dateText"></div><div class="quote">CONSISTENCY OVER INTENSITY</div></div>
     </div>
     <div class="glass focus-card">
-      <div class="focus-head"><span class="eyebrow">YOUR NORTH STAR</span><span class="focus-number">2027 / 04 GOALS</span></div>
-      <div><h2>Become someone<br>you can count on.</h2><p>Small promises kept, every single day.</p></div>
-      <div class="focus-stat"><div><div class="eyebrow">TODAY'S EXECUTION</div><strong id="heroPercent">0%</strong></div><div class="section-tag">SHOW UP.</div></div>
+      <div class="focus-head"><span class="eyebrow">CURRENT FOCUS</span><span class="focus-number">2027 / 01</span></div>
+      <div><h2>Become the person who doesn't need motivation.</h2><p>Execute the basics. Protect your focus. Let the results compound.</p></div>
+      <div class="focus-stat"><span class="muted">TODAY'S COMPLETION</span><strong id="heroPercent">0%</strong></div>
     </div>
   </section>
 
-  <div class="section-head"><div><h2>The big picture</h2><p>Four priorities. One direction. Keep these visible.</p></div><span class="section-tag">01 — 04 / LIFE GOALS</span></div>
+  <div class="section-head"><div><h2>The bigger picture</h2><p>Four pillars. One direction.</p></div><span class="section-tag">01 — 04 / LIFE</span></div>
   <section class="goals">
-    <article class="glass goal"><div class="goal-top"><span class="goal-index">01 / FINANCE</span><span class="goal-icon">↗</span></div><div><h3>FINANCIAL FREEDOM</h3><p>Build a repeatable trading edge and work toward €2K+ net monthly payouts.</p></div><div class="goal-bottom"><div class="bar"><i id="barTrading"></i></div><div class="goal-meta"><span>Trading consistency</span><span id="pctTrading">0%</span></div></div></article>
-    <article class="glass goal"><div class="goal-top"><span class="goal-index">02 / BUILD</span><span class="goal-icon">◇</span></div><div><h3>BUILD FUNDEDESK</h3><p>Turn the idea into a useful product, launch it and learn from real users.</p></div><div class="goal-bottom"><div class="bar"><i id="barBusiness"></i></div><div class="goal-meta"><span>Product progress</span><span id="pctBusiness">0%</span></div></div></article>
-    <article class="glass goal"><div class="goal-top"><span class="goal-index">03 / PHYSICAL</span><span class="goal-icon">✳</span></div><div><h3>PHYSICAL DEVELOPMENT</h3><p>Train consistently, eat well, recover and build a strong, healthy body.</p></div><div class="goal-bottom"><div class="bar"><i id="barFitness"></i></div><div class="goal-meta"><span>Training consistency</span><span id="pctFitness">0%</span></div></div></article>
-    <article class="glass goal"><div class="goal-top"><span class="goal-index">04 / LIFE</span><span class="goal-icon">♡</span></div><div><h3>LIVE A FULL LIFE</h3><p>Make room for friends, dating, new experiences and genuine happiness.</p></div><div class="goal-bottom"><div class="bar"><i id="barLife"></i></div><div class="goal-meta"><span>Life outside the grind</span><span id="pctLife">0%</span></div></div></article>
+    <article class="glass goal"><div class="goal-top"><span class="goal-index">01 / TRADING</span><span class="goal-icon">↗</span></div><div><h3>Become a consistent trader</h3><p>Protect funded accounts. Follow the plan. Build reliable payouts.</p></div><div class="goal-bottom"><div class="bar"><i id="barTrading"></i></div><div class="goal-meta"><span>DAILY PROCESS</span><span id="pctTrading">0%</span></div></div></article>
+    <article class="glass goal"><div class="goal-top"><span class="goal-index">02 / BUSINESS</span><span class="goal-icon">◇</span></div><div><h3>Build The Fundedesk</h3><p>Create a product traders actually need. Ship, learn, improve.</p></div><div class="goal-bottom"><div class="bar"><i id="barBusiness"></i></div><div class="goal-meta"><span>DAILY PROGRESS</span><span id="pctBusiness">0%</span></div></div></article>
+    <article class="glass goal"><div class="goal-top"><span class="goal-index">03 / PHYSICAL</span><span class="goal-icon">⌁</span></div><div><h3>Build your physique</h3><p>Train consistently. Eat well. Recover properly.</p></div><div class="goal-bottom"><div class="bar"><i id="barFitness"></i></div><div class="goal-meta"><span>DAILY HABITS</span><span id="pctFitness">0%</span></div></div></article>
+    <article class="glass goal"><div class="goal-top"><span class="goal-index">04 / PERSONAL</span><span class="goal-icon">✳</span></div><div><h3>Build a life outside work</h3><p>Make memories. Meet people. Become someone you're proud of.</p></div><div class="goal-bottom"><div class="bar"><i id="barLife"></i></div><div class="goal-meta"><span>DAILY PROGRESS</span><span id="pctLife">0%</span></div></div></article>
   </section>
 
-  <div class="section-head"><div><h2>Daily execution</h2><p>Win the day without needing a perfect day.</p></div><span class="section-tag" id="dayLabel">TODAY</span></div>
+  <div class="section-head"><div><h2>Daily execution</h2><p>Win the day by completing the basics.</p></div><span class="section-tag" id="dayLabel">TODAY</span></div>
   <section class="main-grid">
     <div class="glass panel">
-      <div class="panel-title"><h3>Daily checklist</h3><span>Tick as you go</span></div>
-      <div class="eyebrow" style="margin:5px 0 9px">01 / PHYSICAL</div>
+      <div class="panel-title"><h3>Daily checklist</h3><span id="habitCount">0 / 6</span></div>
       <div class="habit-list" id="habits">
-        <div class="habit"><input type="checkbox" id="h1"><label for="h1">Drink 3 litres of water</label><small>3L</small></div>
-        <div class="habit"><input type="checkbox" id="h2"><label for="h2">Track calories & macros</label><small>NUTRITION</small></div>
-        <div class="habit"><input type="checkbox" id="h3"><label for="h3">Gym / planned recovery</label><small>TRAINING</small></div>
+        <div class="habit"><input type="checkbox" id="h1"><label for="h1">Drink 3L of water</label><small>PHYSICAL</small></div>
+        <div class="habit"><input type="checkbox" id="h2"><label for="h2">Track daily macros</label><small>PHYSICAL</small></div>
+        <div class="habit"><input type="checkbox" id="h3"><label for="h3">Gym / recovery</label><small>PHYSICAL</small></div>
+        <div class="habit"><input type="checkbox" id="h4"><label for="h4">Journal trades (if traded)</label><small>TRADING</small></div>
+        <div class="habit"><input type="checkbox" id="h5"><label for="h5">Work on The Fundedesk</label><small>BUSINESS</small></div>
+        <div class="habit"><input type="checkbox" id="h6"><label for="h6">Write a personal daily journal</label><small>PERSONAL</small></div>
       </div>
-      <div class="eyebrow" style="margin:19px 0 9px">02 / TRADING</div>
-      <div class="habit-list">
-        <div class="habit"><input type="checkbox" id="h4"><label for="h4">If I took trades: journal every trade and save the data</label><small>IF TRADED</small></div>
-      </div>
-      <div class="eyebrow" style="margin:19px 0 9px">03 / FUNDEDESK</div>
-      <div class="habit-list">
-        <div class="habit"><input type="checkbox" id="h5"><label for="h5">If I am not working: spend focused time building Fundedesk</label><small>WHEN FREE</small></div>
-        <div class="habit"><input type="checkbox" id="h6"><label for="h6">Journal what happened / what I worked on today</label><small>BUILD LOG</small></div>
-      </div>
-      <div class="progress-row"><span>DAILY COMPLETION</span><strong id="habitCount">0 / 6</strong></div><div class="bar"><i id="dailyBar"></i></div>
-      <p class="muted" style="margin:10px 0 0">No trades or no free time for Fundedesk? Mark the item as not applicable in your own review — don't force a fake task.</p>
+      <div class="progress-row"><span>DAILY COMPLETION</span><strong id="habitCountBottom">0 / 6</strong></div>
+      <div class="bar"><i id="dailyBar"></i></div>
     </div>
     <div class="glass panel">
-      <div class="panel-title"><h3>Weekly targets</h3><span>Reset every Monday</span></div>
-      <div class="week-list" id="weekly">
-        <div class="week-item"><span class="week-dot"></span><div><strong>Review the markets</strong><p>Weekly market review and important levels / context.</p></div><input type="checkbox" data-week="0"></div>
-        <div class="week-item"><span class="week-dot"></span><div><strong>Hindsight: trades I could have taken</strong><p>Review missed opportunities without hindsight bias.</p></div><input type="checkbox" data-week="1"></div>
-        <div class="week-item"><span class="week-dot"></span><div><strong>Review my mistakes</strong><p>Find recurring execution errors and one adjustment.</p></div><input type="checkbox" data-week="2"></div>
-        <div class="week-item"><span class="week-dot"></span><div><strong>Fundedesk progress</strong><p>Make progress when work and life schedule allow.</p></div><input type="checkbox" data-week="3"></div>
-        <div class="week-item"><span class="week-dot"></span><div><strong>Gym consistency</strong><p>Work toward 4 sessions, adjusted for recovery.</p></div><input type="checkbox" data-week="4"></div>
-        <div class="week-item"><span class="week-dot"></span><div><strong>Weekly personal reflection</strong><p>How did I feel? What was good? What needs to change?</p></div><input type="checkbox" data-week="5"></div>
+      <div class="panel-title"><h3>Weekly targets</h3><span id="weekCount">0 / 6</span></div>
+      <div class="week-list">
+        <div class="week-item"><span class="week-dot"></span><div><strong>Weekly market review</strong><p>Review the week's price action and conditions.</p></div><input type="checkbox" data-week="0"></div>
+        <div class="week-item"><span class="week-dot"></span><div><strong>Hindsight review / missed trades</strong><p>Study valid setups and what you could improve.</p></div><input type="checkbox" data-week="1"></div>
+        <div class="week-item"><span class="week-dot"></span><div><strong>Review trading mistakes</strong><p>Identify rule breaks and recurring patterns.</p></div><input type="checkbox" data-week="2"></div>
+        <div class="week-item"><span class="week-dot"></span><div><strong>Fundedesk progress</strong><p>Make a measurable step forward.</p></div><input type="checkbox" data-week="3"></div>
+        <div class="week-item"><span class="week-dot"></span><div><strong>Gym consistency</strong><p>Stay consistent with training and recovery.</p></div><input type="checkbox" data-week="4"></div>
+        <div class="week-item"><span class="week-dot"></span><div><strong>Personal reflection</strong><p>Look back on the week beyond work and trading.</p></div><input type="checkbox" data-week="5"></div>
       </div>
-      <div class="progress-row"><span>WEEKLY COMPLETION</span><strong id="weekCount">0 / 6</strong></div><div class="bar"><i id="weeklyBar"></i></div>
+      <div class="progress-row"><span>WEEKLY COMPLETION</span><strong id="weekWins">0 / 6</strong></div>
+      <div class="bar"><i id="weeklyBar"></i></div>
     </div>
   </section>
 
-  <div class="section-head"><div><h2>Daily journal</h2><p>A few honest lines about how your day actually went.</p></div><span class="section-tag">PERSONAL LOG</span></div>
-  <section class="glass panel">
-    <div class="panel-title"><h3>How was today?</h3><span id="journalDateLabel">TODAY</span></div>
-    <textarea class="field" id="dailyJournal" placeholder="What happened today? How did I feel? What am I proud of? What was difficult? Did I make time for people and enjoy life? What do I want to do differently tomorrow?"></textarea>
-    <div class="save-row"><span class="muted">Saved locally on this device when you press save.</span><button class="btn" id="saveDaily">Save today's journal</button></div>
-  </section>
-
-  <div class="section-head"><div><h2>Reflection & direction</h2><p>Think clearly. Adjust. Keep moving.</p></div><span class="section-tag">REVIEW ROOM</span></div>
+  <div class="section-head"><div><h2>Reflection & history</h2><p>Keep a record of the work behind the results.</p></div><span class="section-tag">JOURNAL / REVIEW</span></div>
   <section class="bottom-grid">
     <div class="glass panel">
-      <div class="panel-title"><h3>Weekly review</h3><span>Write honestly</span></div>
-      <textarea class="field" id="weeklyNotes" placeholder="How did the markets behave? What trades could I have taken? What were my mistakes? What did I build for Fundedesk? How was life outside work? What is one adjustment for next week?"></textarea>
-      <div class="save-row"><span class="muted">Saved locally on this device.</span><button class="btn" id="saveReview">Save review</button></div>
+      <div class="panel-title"><h3>Daily journal</h3><span id="journalDateLabel">TODAY</span></div>
+      <textarea class="field" id="dailyJournal" placeholder="What happened today? What went well? What could be better?"></textarea>
+      <div class="save-row"><span class="muted">Your daily reflection</span><button class="btn" id="saveDaily">Save entry</button></div>
     </div>
     <div class="glass panel">
-      <div class="panel-title"><h3>Monthly scorecard</h3><span>Measure what matters</span></div>
+      <div class="panel-title"><h3>Weekly review</h3><span>WEEKLY</span></div>
+      <textarea class="field" id="weeklyNotes" placeholder="Trading review, business progress, lessons, wins and improvements..."></textarea>
+      <div class="save-row"><span class="muted">End-of-week reflection</span><button class="btn" id="saveReview">Save review</button></div>
+    </div>
+    <div class="glass panel">
+      <div class="panel-title"><h3>Monthly reflection</h3><span>MONTHLY</span></div>
+      <textarea class="field" id="monthlyNotes" placeholder="What did I accomplish this month? What needs to change next month?"></textarea>
+      <div class="save-row"><span class="muted">Long-term progress</span><button class="btn" id="saveMonth">Save month</button></div>
+    </div>
+    <div class="glass panel">
+      <div class="panel-title"><h3>Progress snapshot</h3><span>OVERVIEW</span></div>
       <div class="stats">
-        <div class="stat"><strong id="monthDays">0</strong><span>Days checked</span></div>
-        <div class="stat"><strong id="weekWins">0</strong><span>Weekly targets</span></div>
-        <div class="stat"><strong id="reviewSaved">NO</strong><span>Review saved</span></div>
+        <div class="stat"><strong id="monthDays">0</strong><span>ACTIVE DAYS</span></div>
+        <div class="stat"><strong id="weekWins">0</strong><span>WEEKLY WINS</span></div>
+        <div class="stat"><strong id="reviewSaved">NO</strong><span>REVIEW SAVED</span></div>
       </div>
-      <div style="height:14px"></div>
-      <textarea class="field" id="monthlyNotes" placeholder="Monthly reflection: trading process and payouts, Fundedesk progress, fitness, relationships, experiences and happiness. What improved? What needs to change next month?"></textarea>
-      <div class="save-row"><span class="muted">A payout is an outcome; process is the daily focus.</span><button class="btn" id="saveMonth">Save month</button></div>
+      <p class="muted" style="margin-top:14px">Small actions, repeated over time.</p>
     </div>
   </section>
 
-  <footer class="footer"><span>2027 / Personal operating system</span><span>Discipline your days. Build your freedom.</span><span>Private · Local-first · Free</span></footer>
+  <footer class="footer"><span>2027 LIFE OPERATING SYSTEM</span><span>CONSISTENCY OVER INTENSITY</span><span>BUILT FOR EXECUTION</span></footer>
 </div>
-<div class="modal-backdrop" id="cloudModal"><div class="glass modal"><h3>Connect your Life OS</h3><p>Log in with the same account on your PC and phone. Your Project URL and publishable key stay in this browser.</p><div class="auth-grid"><input id="sbUrl" type="url" placeholder="Supabase Project URL"><input id="sbKey" type="text" placeholder="Publishable key (sb_publishable_…)"><input id="sbEmail" type="email" placeholder="Email address"><input id="sbPassword" type="password" placeholder="Password (min. 6 characters)"></div><p class="auth-note">Use only the publishable key. Never enter your sb_secret_ key here. If you already created an account, choose Log in. Otherwise choose Create account.</p><div class="modal-actions" style="flex-wrap:wrap"><button class="btn" id="closeCloud">Close</button><button class="btn" id="createAccount">Create account</button><button class="btn" id="loginAccount">Log in</button></div><div class="modal-actions"><button class="btn" id="syncNow" style="display:none">Sync now</button><button class="btn" id="logoutAccount" style="display:none">Log out</button></div></div></div><div class="toast" id="toast">Saved</div>
-<div class="modal-backdrop" id="resetModal"><div class="glass modal"><h3>Reset today's checks?</h3><p>This clears only today's six daily checkboxes. Your weekly targets and saved reviews stay untouched.</p><div class="modal-actions"><button class="btn" id="cancelReset">Cancel</button><button class="btn" id="confirmReset">Reset today</button></div></div></div>
+
+<div class="toast" id="toast"></div>
+
+<div class="modal-backdrop" id="cloudModal">
+  <div class="glass modal">
+    <h3>Cloud sync</h3>
+    <p>Sign in on both your PC and phone with the same account to sync your Life OS.</p>
+    <div class="auth-grid">
+      <input id="sbUrl" placeholder="Supabase Project URL">
+      <input id="sbKey" placeholder="Supabase publishable key">
+      <input id="sbEmail" type="email" placeholder="Email">
+      <input id="sbPassword" type="password" placeholder="Password">
+    </div>
+    <p class="auth-note">Use the same Supabase project, email and password on every device. Your data is stored in your private account.</p>
+    <div class="modal-actions">
+      <button class="btn" id="closeCloud">Close</button>
+      <button class="btn" id="logoutAccount" style="display:none">Log out</button>
+      <button class="btn" id="syncNow" style="display:none">Sync now</button>
+      <button class="btn" id="createAccount">Create account</button>
+      <button class="btn" id="loginAccount">Login</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="resetModal">
+  <div class="glass modal">
+    <h3>Reset today's checks?</h3>
+    <p>This only resets today's six checklist items. Your journals and weekly targets stay saved.</p>
+    <div class="modal-actions"><button class="btn" id="cancelReset">Cancel</button><button class="btn" id="confirmReset">Reset day</button></div>
+  </div>
+</div>
+
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const today=new Date(), dateKey=today.toISOString().slice(0,10), mondayOf=d=>{const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x.toISOString().slice(0,10)};
-const weekKey=mondayOf(today), monthKey=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}`;
-const load=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}, save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-$('#fullDate').textContent=today.toLocaleDateString('nl-BE',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-$('#todayPill').textContent=`${today.getFullYear()} / DAILY MODE`;$('#dayLabel').textContent=today.toLocaleDateString('en-US',{weekday:'long'}).toUpperCase();
+const today=new Date();
+const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const dateKey=localDate(today);
+const monday=new Date(today);
+monday.setDate(today.getDate()-((today.getDay()+6)%7));
+const weekKey=localDate(monday);
+const monthKey=dateKey.slice(0,7);
+$('#dateText').textContent=today.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+$('#todayPill').textContent=`${today.getFullYear()} / DAILY MODE`;
+$('#dayLabel').textContent=today.toLocaleDateString('en-US',{weekday:'long'}).toUpperCase();
 let daily=load('los_daily_'+dateKey,Array(6).fill(false)), weekly=load('los_weekly_'+weekKey,Array(6).fill(false));
 let reviews=load('los_reviews',{}), monthly=load('los_monthly',{}), dailyJournals=load('los_daily_journals',{});
+function load(k,fallback){try{const v=localStorage.getItem(k);return v===null?fallback:JSON.parse(v)}catch{return fallback}}
+function save(k,v){localStorage.setItem(k,JSON.stringify(v))}
 const habits=$$('#habits input');
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1700)}
 function render(){habits.forEach((el,i)=>{el.checked=!!daily[i];el.closest('.habit').classList.toggle('done',!!daily[i])});
-const dc=daily.filter(Boolean).length,dp=Math.round(dc/6*100);$('#habitCount').textContent=`${dc} / 6`;$ ('#dailyBar').style.width=dp+'%';$('#heroPercent').textContent=dp+'%';
+const dc=daily.filter(Boolean).length,dp=Math.round(dc/6*100);$('#habitCount').textContent=`${dc} / 6`;$('#habitCountBottom').textContent=`${dc} / 6`;$('#dailyBar').style.width=dp+'%';$('#heroPercent').textContent=dp+'%';
 const wc=weekly.filter(Boolean).length;$('#weekCount').textContent=`${wc} / 6`;$('#weeklyBar').style.width=(wc/6*100)+'%';$('#weekWins').textContent=wc;
 $('#monthDays').textContent=Object.keys(localStorage).filter(k=>k.startsWith('los_daily_')&&JSON.parse(localStorage.getItem(k)||'[]').some(Boolean)).length;
 $('#reviewSaved').textContent=reviews[weekKey]?'YES':'NO';
@@ -151,29 +183,211 @@ $('#confirmReset').onclick=()=>{daily=Array(6).fill(false);save('los_daily_'+dat
 render();
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{})); }
 </script>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 (()=>{
  const status=document.getElementById('syncStatus'), modal=document.getElementById('cloudModal');
- const $id=id=>document.getElementById(id); let client=null,user=null,suppress=false,lastUpdated=null,pushTimer=null,pollTimer=null;
- const cfgUrl=localStorage.getItem('los_supabase_url')||'', cfgKey=localStorage.getItem('los_supabase_key')||'';
- $id('sbUrl').value=cfgUrl; $id('sbKey').value=cfgKey;
+ const $id=id=>document.getElementById(id);
+ let client=null,user=null,suppress=false,lastUpdated=null,pushTimer=null,pollTimer=null;
+ let pushing=false,pushAgain=false,applyingRemote=false;
+
+ const cfgUrl=localStorage.getItem('los_supabase_url')||'';
+ const cfgKey=localStorage.getItem('los_supabase_key')||'';
+ $id('sbUrl').value=cfgUrl;
+ $id('sbKey').value=cfgKey;
+
  const setStatus=t=>{status.textContent=t};
- const open=()=>{modal.classList.add('open');$id('syncNow').style.display=user?'inline-block':'none';$id('logoutAccount').style.display=user?'inline-block':'none'};
+ const open=()=>{
+   modal.classList.add('open');
+   $id('syncNow').style.display=user?'inline-block':'none';
+   $id('logoutAccount').style.display=user?'inline-block':'none';
+ };
  const close=()=>modal.classList.remove('open');
- const snapshot=()=>{const out={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('los_')&&!k.startsWith('los_supabase_')){try{out[k]=JSON.parse(localStorage.getItem(k))}catch{out[k]=localStorage.getItem(k)}}}return out};
- const applySnapshot=data=>{suppress=true;try{Object.keys(data||{}).forEach(k=>{if(k.startsWith('los_')&&!k.startsWith('los_supabase_'))localStorage.setItem(k,JSON.stringify(data[k]))})}finally{suppress=false}};
- const initClient=()=>{const u=$id('sbUrl').value.trim(),k=$id('sbKey').value.trim();if(!u||!k)throw new Error('Vul eerst je Project URL en publishable key in.');if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(u))throw new Error('Controleer je Project URL.');if(!k.startsWith('sb_publishable_'))throw new Error('Gebruik de sb_publishable_ key, niet de secret key.');localStorage.setItem('los_supabase_url',u);localStorage.setItem('los_supabase_key',k);client=window.supabase.createClient(u,k);return client};
- const pullAndMerge=async()=>{const {data,error}=await client.from('life_os_data').select('data,updated_at').eq('user_id',user.id).maybeSingle();if(error)throw error;const local=snapshot();if(!data){const {error:e}=await client.from('life_os_data').upsert({user_id:user.id,data:local,updated_at:new Date().toISOString()},{onConflict:'user_id'});if(e)throw e;lastUpdated=new Date().toISOString();setStatus('Synced ✓');return}
- const cloud=data.data||{}, merged={...local,...cloud};applySnapshot(merged);const {data:written,error:e}=await client.from('life_os_data').upsert({user_id:user.id,data:merged,updated_at:new Date().toISOString()},{onConflict:'user_id'}).select('updated_at').single();if(e)throw e;lastUpdated=written?.updated_at||data.updated_at;setStatus('Synced ✓');location.reload();};
- const push=async()=>{if(!client||!user||suppress)return;const payload=snapshot();const {data,error}=await client.from('life_os_data').upsert({user_id:user.id,data:payload,updated_at:new Date().toISOString()},{onConflict:'user_id'}).select('updated_at').single();if(error){setStatus('Sync error');console.error(error);return}lastUpdated=data?.updated_at||new Date().toISOString();setStatus('Synced ✓')};
- const schedulePush=()=>{if(!user||suppress)return;setStatus('Saving…');clearTimeout(pushTimer);pushTimer=setTimeout(push,900)};
-const startPolling=()=>{clearInterval(pollTimer);pollTimer=setInterval(async()=>{if(!client||!user||document.hidden)return;try{const {data,error}=await client.from('life_os_data').select('data,updated_at').eq('user_id',user.id).maybeSingle();if(error||!data)return;if(data.updated_at!==lastUpdated){applySnapshot(data.data||{});lastUpdated=data.updated_at;setStatus('Updated from cloud');location.reload()}}catch(e){console.error(e)}},5000)}; const connect=async(mode)=>{try{initClient();const email=$id('sbEmail').value.trim(),password=$id('sbPassword').value;if(!email||!password)throw new Error('Vul je e-mailadres en wachtwoord in.');setStatus('Connecting…');let result;if(mode==='signup')result=await client.auth.signUp({email,password});else result=await client.auth.signInWithPassword({email,password});if(result.error)throw result.error;if(!result.data.session){setStatus('Check your email');alert('Account aangemaakt. Bevestig eerst je e-mailadres via de mail van Supabase. Daarna kan je hier inloggen.');return}user=result.data.user;await pullAndMerge();startPolling();open();$id('syncNow').style.display='inline-block';$id('logoutAccount').style.display='inline-block'}catch(e){setStatus('Not connected');alert(e.message||'Er ging iets mis. Controleer je gegevens en Supabase policies.')}};
- $id('cloudButton').onclick=open;$id('closeCloud').onclick=close;$id('loginAccount').onclick=()=>connect('login');$id('createAccount').onclick=()=>connect('signup');$id('syncNow').onclick=push;
- $id('logoutAccount').onclick=async()=>{if(client)await client.auth.signOut();user=null;clearInterval(pollTimer);setStatus('Local only');open()};
- if(cfgUrl&&cfgKey&&window.supabase){try{client=window.supabase.createClient(cfgUrl,cfgKey);client.auth.getSession().then(async({data,error})=>{if(error||!data.session)return;user=data.session.user;try{const {data:row,error:e}=await client.from('life_os_data').select('data,updated_at').eq('user_id',user.id).maybeSingle();if(e)throw e;if(row){const cloud=row.data||{},local=snapshot();applySnapshot({...cloud,...local});lastUpdated=row.updated_at;if(JSON.stringify(cloud)!==JSON.stringify(snapshot()))await push();else setStatus('Synced ✓')}else await push();startPolling()}catch(e){setStatus('Sync error');console.error(e)}})}catch(e){setStatus('Local only')}}
- const originalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){originalSet.call(this,k,v);if(this===localStorage&&typeof k==='string'&&k.startsWith('los_')&&!k.startsWith('los_supabase_'))schedulePush()};
+
+ const snapshot=()=>{
+   const out={};
+   for(let i=0;i<localStorage.length;i++){
+     const k=localStorage.key(i);
+     if(k&&k.startsWith('los_')&&!k.startsWith('los_supabase_')){
+       try{out[k]=JSON.parse(localStorage.getItem(k))}
+       catch{out[k]=localStorage.getItem(k)}
+     }
+   }
+   return out;
+ };
+
+ const applySnapshot=data=>{
+   suppress=true;
+   try{
+     Object.keys(data||{}).forEach(k=>{
+       if(k.startsWith('los_')&&!k.startsWith('los_supabase_')){
+         localStorage.setItem(k,JSON.stringify(data[k]));
+       }
+     });
+   }finally{suppress=false}
+ };
+
+ // Cloud wins when the same key exists. Local-only keys are retained,
+ // so new data created offline can still be uploaded without replacing
+ // newer data already stored in Supabase.
+ const mergeCloudFirst=(cloud,local)=>({...local,...cloud});
+
+ const initClient=()=>{
+   const u=$id('sbUrl').value.trim(),k=$id('sbKey').value.trim();
+   if(!u||!k)throw new Error('Vul eerst je Project URL en publishable key in.');
+   if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(u))throw new Error('Controleer je Project URL.');
+   if(!k.startsWith('sb_publishable_'))throw new Error('Gebruik de sb_publishable_ key, niet de secret key.');
+   localStorage.setItem('los_supabase_url',u);
+   localStorage.setItem('los_supabase_key',k);
+   client=window.supabase.createClient(u,k);
+   return client;
+ };
+
+ const writeCloud=async payload=>{
+   const {data,error}=await client.from('life_os_data')
+     .upsert({user_id:user.id,data:payload,updated_at:new Date().toISOString()},{onConflict:'user_id'})
+     .select('updated_at').single();
+   if(error)throw error;
+   lastUpdated=data?.updated_at||null;
+ };
+
+ const pullAndMerge=async()=>{
+   const {data,error}=await client.from('life_os_data')
+     .select('data,updated_at').eq('user_id',user.id).maybeSingle();
+   if(error)throw error;
+
+   const local=snapshot();
+   if(!data){
+     await writeCloud(local);
+     setStatus('Synced ✓');
+     return;
+   }
+
+   const cloud=data.data||{};
+   const merged=mergeCloudFirst(cloud,local);
+   applySnapshot(merged);
+   lastUpdated=data.updated_at;
+
+   if(Object.keys(merged).some(k=>!(k in cloud))){
+     await writeCloud(merged);
+   }
+   setStatus('Synced ✓');
+ };
+
+ const push=async()=>{
+   if(!client||!user||suppress)return;
+   if(pushing){pushAgain=true;return}
+   pushing=true;
+   try{
+     do{
+       pushAgain=false;
+       await writeCloud(snapshot());
+     }while(pushAgain);
+     setStatus('Synced ✓');
+   }catch(e){
+     setStatus('Sync error');
+     console.error('Life OS cloud push failed:',e);
+   }finally{pushing=false}
+ };
+
+ const schedulePush=()=>{
+   if(!user||suppress||applyingRemote)return;
+   setStatus('Saving…');
+   clearTimeout(pushTimer);
+   pushTimer=setTimeout(()=>push(),700);
+ };
+
+ const startPolling=()=>{
+   clearInterval(pollTimer);
+   pollTimer=setInterval(async()=>{
+     if(!client||!user||document.hidden||pushing||pushTimer||applyingRemote)return;
+     try{
+       const {data,error}=await client.from('life_os_data')
+         .select('data,updated_at').eq('user_id',user.id).maybeSingle();
+       if(error)throw error;
+       if(!data||!data.updated_at||data.updated_at===lastUpdated)return;
+
+       applyingRemote=true;
+       applySnapshot(data.data||{});
+       lastUpdated=data.updated_at;
+       setStatus('Updated from cloud');
+       location.reload();
+     }catch(e){
+       console.error('Life OS cloud poll failed:',e);
+       setStatus('Sync error');
+     }finally{applyingRemote=false}
+   },3000);
+ };
+
+ const connect=async mode=>{
+   try{
+     initClient();
+     const email=$id('sbEmail').value.trim();
+     const password=$id('sbPassword').value;
+     if(!email||!password)throw new Error('Vul je e-mailadres en wachtwoord in.');
+     setStatus('Connecting…');
+     const result=mode==='signup'
+       ?await client.auth.signUp({email,password})
+       :await client.auth.signInWithPassword({email,password});
+     if(result.error)throw result.error;
+     if(!result.data.session){
+       setStatus('Check your email');
+       alert('Account aangemaakt. Bevestig eerst je e-mailadres via de mail van Supabase. Daarna kan je hier inloggen.');
+       return;
+     }
+     user=result.data.user;
+     await pullAndMerge();
+     startPolling();
+     open();
+     $id('syncNow').style.display='inline-block';
+     $id('logoutAccount').style.display='inline-block';
+   }catch(e){
+     setStatus('Not connected');
+     alert(e.message||'Er ging iets mis. Controleer je gegevens en Supabase policies.');
+   }
+ };
+
+ $id('cloudButton').onclick=open;
+ $id('closeCloud').onclick=close;
+ $id('loginAccount').onclick=()=>connect('login');
+ $id('createAccount').onclick=()=>connect('signup');
+ $id('syncNow').onclick=push;
+ $id('logoutAccount').onclick=async()=>{
+   if(client)await client.auth.signOut();
+   user=null;
+   clearInterval(pollTimer);
+   clearTimeout(pushTimer);
+   setStatus('Local only');
+   open();
+ };
+
+ if(cfgUrl&&cfgKey&&window.supabase){
+   try{
+     client=window.supabase.createClient(cfgUrl,cfgKey);
+     client.auth.getSession().then(async({data,error})=>{
+       if(error||!data.session)return;
+       user=data.session.user;
+       try{
+         await pullAndMerge();
+         startPolling();
+       }catch(e){
+         setStatus('Sync error');
+         console.error('Life OS initial sync failed:',e);
+       }
+     });
+   }catch(e){setStatus('Local only');console.error(e)}
+ }
+
+ const originalSet=Storage.prototype.setItem;
+ Storage.prototype.setItem=function(k,v){
+   originalSet.call(this,k,v);
+   if(this===localStorage&&typeof k==='string'&&k.startsWith('los_')&&!k.startsWith('los_supabase_')){
+     schedulePush();
+   }
+ };
  window.addEventListener('online',()=>{if(user)push()});
 })();
 </script>
-</body></html>
+</body>
+</html>
