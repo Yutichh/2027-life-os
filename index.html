@@ -295,8 +295,11 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
    if(!user||suppress||applyingRemote)return;
    setStatus('Saving…');
    clearTimeout(pushTimer);
-   pushTimer=setTimeout(()=>push(),700);
- };
+   pushTimer=setTimeout(()=>{
+     pushTimer=null;
+     push();
+   },700);
+};
 
  const startPolling=()=>{
    clearInterval(pollTimer);
